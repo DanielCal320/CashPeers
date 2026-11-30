@@ -1,14 +1,39 @@
-.venv/
-.env
-__pycache__/
-*.pyc
 
+# ==============================
+# PYTHON
+# ==============================
 .venv/
-node_modules/
-cashpeers-web/node_modules/
-cashpeers-web/.next/
+venv/
 __pycache__/
+*.py[cod]
 .pytest_cache/
 
+# ==============================
+# NEXT.JS / NODE
+# ==============================
+node_modules/
+.next/
+out/
+
+# ==============================
+# VARIABLES DE ENTORNO
+# ==============================
 .env
-cashpeers-web/.env*
+.env.*
+!.env.example
+
+# Variables locales de la aplicación web
+cashpeers-web/.env
+cashpeers-web/.env.*
+!cashpeers-web/.env.example
+
+# ==============================
+# ARCHIVOS DEL SISTEMA
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# TEMPORALES
+# ==============================
+*.log

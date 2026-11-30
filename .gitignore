@@ -1,0 +1,14 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+
+.venv/
+node_modules/
+cashpeers-web/node_modules/
+cashpeers-web/.next/
+__pycache__/
+.pytest_cache/
+
+.env
+cashpeers-web/.env*
